@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.services{
+    min-height: 500px;
+    background-color: #234443;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.card{
+    height: 200px;
+    width:20%;
+    background-color: antiquewhite;
+    border:1px solid #01c7c0;
+    font-size: 2rem;
+    font-family:'Courier New', Courier, monospace;
+    display: flex;
+    flex: 1 1 250px;
+    align-items: center;
+    justify-content: center;
+}
+.navbar{
+    position: sticky;
+    top:0;
+    z-index:2;
+    background-color:rgb(188, 248, 250);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+.navbar li{
+    display:inline-block;
+}
